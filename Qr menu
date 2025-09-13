@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>Манай Меню</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { text-align: center; }
+        .menu-item { margin: 20px 0; display: flex; align-items: center; }
+        .menu-item img { width: 150px; height: auto; margin-right: 20px; border: 1px solid #ddd; }
+        .menu-item .info { }
+        .menu-item .info h2 { margin: 0; }
+        .menu-item .info p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <h1>Манай Меню</h1>
+
+    <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Karaage">
+        <div class="info">
+            <h2>Karaage</h2>
+            <p>6000₮</p>
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Shougayaki">
+        <div class="info">
+            <h2>Shougayaki</h2>
+            <p>6000₮</p>
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Omuraisu">
+        <div class="info">
+            <h2>Omuraisu</h2>
+            <p>10000₮</p>
+        </div>
+    </div>
+
+</body>
+</html>
